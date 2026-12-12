@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1-kurs guruh doshlari</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">1-kurs</p>
+      <h1>Axborot texnologiyalari va kommunikatsiyalari</h1>
+      <p class="subtitle">Guruhdagi odamerlar ro'yxati</p>
+    </header>
+
+    <section class="toolbar" aria-label="Boshqaruv">
+      <label class="search">
+        <span>Qidirish</span>
+        <input id="searchInput" type="search" placeholder="Ism yoki familiya...">
+      </label>
+      <button id="openForm" class="primary" type="button">+ Odamer qo'shish</button>
+    </section>
+
+    <section id="studentsGrid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <dialog id="studentDialog">
+    <form id="studentForm" method="dialog">
+      <div class="dialog-head">
+        <h2>Yangi odamer</h2>
+        <button id="closeForm" class="icon-button" type="button" aria-label="Yopish">×</button>
+      </div>
+      <label>Ism va familiya
+        <input name="name" required maxlength="60" placeholder="Masalan: Ali Valiyev">
+      </label>
+      <label>Telegram yoki GitHub
+        <input name="contact" maxlength="100" placeholder="Masalan: @ali yoki github.com/ali">
+      </label>
+      <label>Qiziqishlar
+        <input name="interest" maxlength="100" placeholder="Masalan: Web dasturlash">
+      </label>
+      <button class="primary" type="submit">Saqlash</button>
+    </form>
+  </dialog>
+
+  <template id="studentTemplate">
+    <article class="card">
+      <div class="avatar"></div>
+      <div class="card-body">
+        <h2 class="name"></h2>
+        <p class="interest"></p>
+        <p class="contact"></p>
+      </div>
+      <button class="delete" type="button" title="Ro'yxatdan o'chirish">O'chirish</button>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
